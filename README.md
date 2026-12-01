@@ -125,4 +125,4 @@ ScanPair does not use their code or claim to outperform them. Choose a more capa
 
 ## License
 
-MIT. See [LICENSE](LICENSE). Poppler is an external dependency with its own license; it is not bundled here.
+Fork-and-Use License (permission required to modify). See [LICENSE](LICENSE). Poppler is an external dependency with its own license; it is not bundled here.
