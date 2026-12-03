@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" width="128" alt="scanpair logo"></p>
+
 # ScanPair
 
 **Two scans. One review queue.**
